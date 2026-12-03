@@ -651,6 +651,8 @@ The ten preflight mistakes that generate 80% of shop-floor rage:
 
 Rules of the digital file checklist (the shop's "preflight one-pager"): bleed, margins/safe zone, CMYK mode + correct profile, images ≥ 300 dpi, fonts embedded, overprint settings, TAC, marks (crop/bleed/registration marks, color bars, fold/cut lines), file naming, PDF/X-4.
 
+[Bleed box coordinate check](https://kit.chcbz.net/tools/pdf-production-box-audit/) — paste the page-box coordinates in PDF points to compare each edge with the shop’s required bleed; it does not check PDF/X or whether the artwork reaches the bleed edge.
+
 **Imposition creep** — page drift from inner to outer across saddle-stitched signatures; the outermost sheet's content shifts by roughly (sheet count × paper caliper) ÷ 2, stepped page by page — imposition tools compute it from page count and caliper, and the folder proves it.
 
 **Booklet "page count" traps** — pages not sheets: Saddle stitchers need a multiple of 4; perfect bound a multiple of 2; spiral any count but tabs must line up in an over/under pattern someone has to hand-fold.
