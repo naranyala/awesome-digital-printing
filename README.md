@@ -655,6 +655,8 @@ Rules of the digital file checklist (the shop's "preflight one-pager"): bleed, m
 
 **Booklet "page count" traps** — pages not sheets: Saddle stitchers need a multiple of 4; perfect bound a multiple of 2; spiral any count but tabs must line up in an over/under pattern someone has to hand-fold.
 
+**Print scale** — Print a [100 mm test line](https://freeprintertestpage.com/print-scale-test/) through the same PDF viewer and driver as the job and measure it before proofing a template. If it comes out at 97 mm, check for “Fit to page” before resizing the artwork.
+
 ---
 
 ## 13. Glossary: The Idioms of the Trade
